@@ -76,6 +76,7 @@
 - [AI Directory](https://aidirectory.wiki) :: Curated list of the best AI tools.
 - [AI Dir](https://aidir.wiki) :: AI tools directory.
 - [Futurepedia](https://futurepedia.wiki) :: AI tools aggregator with daily launch listings.
+- [Tool Index](https://toolindex.net) :: Curated directory of AI tools, SaaS and developer software.
 - [uNeed](https://uneed.best) :: Discover and share AI tools every day.
 - [Dang AI](https://dang.ai) :: Directory of AI tools and future technology resources.
 - [SubmitAiTools](https://submitaitools.org) :: Simple platform to discover and share AI tools.
