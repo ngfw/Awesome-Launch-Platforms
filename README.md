@@ -109,6 +109,7 @@
 - [TrustMRR](https://trustmrr.com) :: The database of verified startup revenues.
 - [Fazier](https://fazier.com) :: Marketplace for SaaS products and startup tools.
 - [SaaSHub](https://www.saashub.com) :: Software alternatives and reviews platform.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [SaasHunt](https://saashunt.best) :: Product Hunt alternative for SaaS products.
 - [SpotSaaS](https://spotsaas.com) :: SaaS discovery platform and marketplace.
 - [BuildVoyage](https://buildvoyage.com) :: Discover and track real micro-SaaS journeys.
