@@ -118,6 +118,7 @@
 - [Saassy Board](https://saassy-board.com) :: Launch SaaS, earn rewards.
 - [FoundrList](https://foundrlist.com) :: SaaS and startup directory.
 - [startuups](https://startuups.com) :: Launch platform for SaaS products.
+- [SponsorRadar](https://www.sponsorradar.io): Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking.
 
 ---
 
